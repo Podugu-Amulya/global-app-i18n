@@ -1,0 +1,60 @@
+.App {
+  text-align: center;
+}
+
+.App-header {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+  background-color: #282c34;
+}
+
+.language-switcher {
+    position: fixed;
+    /* Use margin-inline-start instead of margin-left/right for RTL support */
+    inset-inline-start: 20px; 
+    top: 20px;
+    padding: 10px;
+}
+
+.content-container {
+    background: #3c424d;
+    padding: 30px;
+    border-radius: 8px;
+    width: 80%;
+    max-width: 600px;
+    /* Use logical margin properties */
+    margin-block-start: 40px; 
+}
+
+/* LTR/RTL Layout Adjustments */
+.ltr-layout {
+    text-align: left; /* English, Spanish, Japanese */
+}
+
+.rtl-layout {
+    text-align: right; /* Arabic */
+}
+
+/* Table styling */
+.data-table {
+    width: 100%;
+    /* Use logical properties for border spacing */
+    border-collapse: collapse; 
+    margin-block-start: 20px;
+}
+
+.data-table td {
+    padding: 10px;
+    border: 1px solid #4f5866;
+}
+
+.data-table tr td:first-child {
+    font-weight: bold;
+    /* Use logical padding for internal cell structure */
+    padding-inline-end: 20px; 
+}

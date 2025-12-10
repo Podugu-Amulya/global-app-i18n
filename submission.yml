@@ -1,0 +1,15 @@
+# Required: This file contains commands for automated testing and building.
+
+# The 'build' stage executes commands to create the final production-ready code.
+build:
+  # The command that creates the final optimized code in the 'build' folder.
+  - name: Build Production Code
+    command: npm run build
+
+# The 'test' stage executes commands to run unit, integration, and end-to-end tests.
+test:
+  # Command to run the test suite. 
+  # Since we used the default Create React App setup, we use 'npm test' which 
+  # includes unit testing.
+  - name: Run Tests
+    command: npm test -- --passWithNoTests
